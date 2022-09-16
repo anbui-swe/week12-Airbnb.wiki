@@ -19,7 +19,7 @@ store = {
   },
 
 
-reviews: {
+(spot) reviews: {
     [reviewId]: {
       reviewData,
       User: {
@@ -29,7 +29,7 @@ Images: [imagesData],
     },
   },
 
-  userReviews: {
+(user) reviews: {
     [reviewId]: {
       reviewData,
       User: {
