@@ -2,6 +2,8 @@ Redux store shape:
 store = {
 
   session: {},
+
+
  spots: {
     [spotId]: {
       spotData,
@@ -15,6 +17,7 @@ store = {
       ownerData,
     },
   },
+
 
 reviews: {
     [reviewId]: {
