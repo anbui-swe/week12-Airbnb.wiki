@@ -22,8 +22,7 @@ reviews: {
       User: {
         userData,
       },
-
-      Images: [imagesData],
+Images: [imagesData],
     },
   },
 
