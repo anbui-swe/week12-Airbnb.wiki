@@ -15,6 +15,7 @@ store = {
       ownerData,
     },
   },
+
   spotReviews: {
     [reviewId]: {
       reviewData,
@@ -24,6 +25,7 @@ store = {
       ReviewImages: [imagesData],
     },
   },
+
   userReviews: {
     [reviewId]: {
       reviewData,
