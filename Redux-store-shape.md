@@ -16,13 +16,14 @@ store = {
     },
   },
 
-  spotReviews: {
+reviews: {
     [reviewId]: {
       reviewData,
       User: {
         userData,
       },
-      ReviewImages: [imagesData],
+
+      Images: [imagesData],
     },
   },
 
