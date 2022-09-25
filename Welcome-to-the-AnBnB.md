@@ -1,5 +1,5 @@
-airbedandbreakfast
-airbedandbreakfast is a website clone, inspired by airbnb (https://www.airbnb.com/).
+AnBnB
+AnBnB is a website clone, inspired by airbnb (https://www.airbnb.com/).
 
 Wiki Link
 API routes
@@ -28,5 +28,3 @@ React
 Redux
 
 Heroku
-
-Splash page
