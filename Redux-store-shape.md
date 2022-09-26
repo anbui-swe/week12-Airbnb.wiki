@@ -1,43 +1,34 @@
 Redux store shape:
-store = {
-
-  session: {},
-
-
- spots: {
-    [spotId]: {
-      spotData,
-    },
-  },
- 
-  singleSpot: {
-    spotData,
-    Images: [imagesData],
-    Owner: {
-      ownerData,
-    },
-  },
-
-
-(spot) reviews: {
-    [reviewId]: {
-      reviewData,
-      User: {
-        userData,
-      },
-Images: [imagesData],
-    },
-  },
-
-(user) reviews: {
-    [reviewId]: {
-      reviewData,
-      User: {
-        userData,
-      },
-      Spot: {
-        spotData,
-      },
-      Images: [imagesData],
-    },
-  },
+session: {
+user: {
+ id,
+ firstName,
+ lastName,
+ username,
+ email}
+},
+  spots: {
+id
+ownerId
+name,
+address,
+city,
+state,
+country,
+lat,
+lng,
+name,
+description,
+price,
+avgRating,
+previewImage
+}
+  reviews: {
+id,
+userId,
+spotId,
+images,
+review,
+stars
+  }
+}
