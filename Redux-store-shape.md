@@ -3,17 +3,18 @@ Redux store shape:
 
 session: {
 
+
 user: {
- id,
+id,
  firstName,
  lastName,
  username,
- email}
+ email
 },
 
 
   spots: {
-id
+id,
 ownerId
 name,
 address,
@@ -27,7 +28,7 @@ description,
 price,
 avgRating,
 previewImage
-}
+},
 
 
   reviews: {
@@ -37,5 +38,7 @@ spotId,
 images,
 review,
 stars
-  }
+},
+
+
 }
